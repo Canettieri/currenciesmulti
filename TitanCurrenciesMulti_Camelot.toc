@@ -1,5 +1,6 @@
 ## Interface: 16001
 ## Title: Titan Panel [|cff336699Currencies|r] Multi! |cff00aa00@project-version@ Forever|r
+## IconTexture: Interface\Icons\INV_Misc_Coin_03
 ## Notes: Track Forever currencies and gold on Titan Panel.
 ## Notes-ptBR: Rastreie moedas do Forever e ouro no Titan Panel.
 ## Author: Canettieri

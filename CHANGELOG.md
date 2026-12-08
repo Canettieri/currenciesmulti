@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [12.1.1] - 2026-12-08
+
+### Added
+
+- Added a coin icon to the WoW AddOns list on all supported clients.
+
+### Changed
+
+- Updated the Retail interface to 120107 for WoW 12.1.7.
+
 ## [12.1.0] - 2026-11-23
 
 ### Added
