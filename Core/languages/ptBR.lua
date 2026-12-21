@@ -128,6 +128,7 @@ L["NoLove"] = "Disponível através do evento\r'O Amor Está No Ar'."
 L["HallowEnd"] = "Disponível através do\revento 'Noturnália'."
 --- Children's Week items
 L["NoChildrensWeek"] = "Disponível durante o evento\rSemana das Crianças."
+L["WinterVeil"] = "Disponível durante a Festa do Véu de Inverno."
 
 ------ Legion pack
 --- Ancient Mana

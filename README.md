@@ -10,7 +10,7 @@ Titan Panel is required.
 
 ## Features
 
-- 172 currency and resource trackers on Retail, including Midnight, Housing, and older expansions.
+- 173 currency and resource trackers on Retail, including Midnight, Housing, and older expansions.
 - 28 trackers tailored to Mists of Pandaria Classic.
 - 6 currency and money trackers tailored to WoW: Forever.
 - Individual Titan plugins, so only the currencies you choose are displayed on the bar.
@@ -25,7 +25,7 @@ Titan Panel is required.
 
 | Game client | Included trackers | Main coverage |
 | --- | ---: | --- |
-| Retail / Midnight | 172 | Midnight, Housing, The War Within, Dragonflight, Shadowlands, and legacy content |
+| Retail / Midnight | 173 | Midnight, Housing, The War Within, Dragonflight, Shadowlands, and legacy content |
 | Mists of Pandaria Classic | 28 | Mists of Pandaria, Cataclysm, Wrath of the Lich King, events, and general currencies |
 | WoW: Forever / Camelot | 6 | Merchant's Favor, Tarnished Undermine Real, Darkmoon Prize Ticket, Honor Points, Rank Points, and Gold |
 
@@ -46,7 +46,7 @@ Most plugins update automatically when your currency or item quantity changes. T
 
 ## Retail currencies and resources
 
-The Retail client currently includes 172 trackers.
+The Retail client currently includes 173 trackers.
 
 ### Midnight (45)
 
@@ -96,9 +96,9 @@ Mark of the World Tree.
 
 Champion's Seal and Epicurean's Award.
 
-### Events, PvP, pets, and general currencies (18)
+### Events, PvP, pets, and general currencies (19)
 
-Brawler's Gold, Brewfest Prize Token, Burning Blossom, Well-Loved Figurine, Coin of Ancestry, Conquest, Darkmoon Prize Ticket, Gold, Honor, Love Token, Mark of Honor, Polished Pet Charm, Shiny Pet Charm, Spooky Supplies, Timewarped Badge, Trader's Tender, Tol Barad Commendation, and Tricky Treat.
+Brawler's Gold, Brewfest Prize Token, Burning Blossom, Well-Loved Figurine, Coin of Ancestry, Conquest, Darkmoon Prize Ticket, Enchanted Snowflake, Gold, Honor, Love Token, Mark of Honor, Polished Pet Charm, Shiny Pet Charm, Spooky Supplies, Timewarped Badge, Trader's Tender, Tol Barad Commendation, and Tricky Treat.
 
 ## Mists of Pandaria Classic currencies
 

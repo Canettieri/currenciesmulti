@@ -206,6 +206,7 @@ L["NoCataCurrency05"] = "Disponible dans les donjons héroïques du protocole In
 L["NoCataCurrency06"] = "Obtenue en arène cotée et sur les champs de bataille cotés."
 L["NoCataCurrency07"] = "Disponible dans les donjons héroïques du protocole Crépuscule."
 L["NoChildrensWeek"] = "Disponible pendant la Semaine des enfants."
+L["WinterVeil"] = "Disponible pendant la fête du Voile d’hiver."
 L["NoDFCurrency01"] = "Le titre « Brise-monde » est requis pour l’obtenir."
 L["NoEventCurrency01"] = "Disponible pendant la fête du Feu du solstice d’été."
 L["noheart"] = "|cFFFF2e2ePas de Cœur d’Azeroth !"

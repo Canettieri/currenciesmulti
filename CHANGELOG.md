@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [12.2.0] - 2026-12-21
+
+### Added
+
+- Added **Enchanted Snowflake** tracking on Retail for the Feast of Winter Veil, with an event tooltip in all seven supported languages. Thanks to Protuhj for [PR #148](https://github.com/Canettieri/currenciesmulti/pull/148).
+
 ## [12.1.1] - 2026-12-08
 
 ### Added

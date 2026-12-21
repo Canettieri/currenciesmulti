@@ -189,6 +189,7 @@ L["NoCataCurrency05"] = "Disponible en mazmorras heroicas del Protocolo Inferno.
 L["NoCataCurrency06"] = "Se obtiene en arenas puntuadas y campos de batalla puntuados."
 L["NoCataCurrency07"] = "Disponible en mazmorras heroicas del Protocolo Crepúsculo."
 L["NoChildrensWeek"] = "Disponible durante el evento Semana de los Niños."
+L["WinterVeil"] = "Disponible durante el Festival de Invierno."
 L["NoDFCurrency01"] = "Necesitas el título «Rompemundos» para obtenerla."
 L["NoEventCurrency01"] = "Disponible durante el Festival del Fuego del Solsticio."
 L["noheart"] = "|cFFFF2e2e¡No tienes el Corazón de Azeroth!"

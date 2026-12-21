@@ -209,6 +209,7 @@ L["NoCataCurrency05"] = "In heroischen Dungeons des Protokolls Inferno verfügba
 L["NoCataCurrency06"] = "Durch gewertete Arenakämpfe und Schlachtfelder erhältlich."
 L["NoCataCurrency07"] = "In heroischen Dungeons des Protokolls Zwielicht verfügbar."
 L["NoChildrensWeek"] = "Während der Kinderwoche verfügbar."
+L["WinterVeil"] = "Während des Winterhauchfests verfügbar."
 L["NoDFCurrency01"] = "Zum Erhalt wird der Titel „Weltenbrecher“ benötigt."
 L["NoEventCurrency01"] = "Während des Sonnenwendfests verfügbar."
 L["noheart"] = "|cFFFF2e2eKein Herz von Azeroth!"
