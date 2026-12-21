@@ -126,6 +126,8 @@ L["NoLove"] = "Available through the event\rLove is in the Air."
 L["HallowEnd"] = "Available through the event\rHallow's End."
 --- Children's Week items
 L["NoChildrensWeek"] = "Available through the event\rChildren's Week"
+--- Feast of Winter Veil items
+L["WinterVeil"] = "Available through the event\rFeast of Winter Veil"
 
 ------ Legion pack
 --- Ancient Mana
